@@ -1,0 +1,77 @@
+{
+  "nav": {
+    "title": "AI Content Authenticity Checker",
+    "home": "Home",
+    "about": "About"
+  },
+  "hero": {
+    "badge": "AI-Powered Detection",
+    "title": "Verify Content Authenticity",
+    "subtitle": "Detect AI-generated, manipulated, and deepfake content with cutting-edge forensic AI analysis.",
+    "cta": "Start Analysis",
+    "stats": {
+      "accuracy": "99.2% Accuracy",
+      "scans": "1M+ Scans",
+      "speed": "< 5s Analysis"
+    }
+  },
+  "upload": {
+    "title": "Upload Content for Analysis",
+    "subtitle": "Upload an image, video, or paste a social media link to verify its authenticity.",
+    "tabs": {
+      "image": "Image",
+      "video": "Video",
+      "link": "Social Link"
+    },
+    "image": {
+      "title": "Upload Image",
+      "description": "Drag & drop or click to upload",
+      "formats": "JPG, JPEG, PNG — Max 20MB",
+      "button": "Choose Image"
+    },
+    "video": {
+      "title": "Upload Video",
+      "description": "Drag & drop or click to upload",
+      "formats": "MP4 — Max 100MB",
+      "button": "Choose Video"
+    },
+    "link": {
+      "title": "Paste Social Media Link",
+      "placeholder": "https://instagram.com/p/...",
+      "supported": "Instagram, Twitter/X, YouTube supported",
+      "button": "Extract & Analyze"
+    },
+    "analyze": "Analyze Content",
+    "analyzing": "Analyzing...",
+    "remove": "Remove"
+  },
+  "results": {
+    "title": "Analysis Results",
+    "score": "Authenticity Score",
+    "real": "Real",
+    "aiGenerated": "AI Generated",
+    "manipulated": "Manipulated",
+    "risk": "Risk Level",
+    "riskLevels": {
+      "low": "Low Risk",
+      "medium": "Medium Risk",
+      "high": "High Risk"
+    },
+    "findings": "Key Findings",
+    "explanation": "AI Explanation",
+    "download": "Download PDF Report",
+    "newAnalysis": "New Analysis"
+  },
+  "findings": {
+    "gan_patterns": "GAN-style pixel patterns detected in the image.",
+    "metadata_intact": "Image metadata appears intact and unmodified.",
+    "face_symmetry": "Face symmetry inconsistency detected.",
+    "lip_sync": "Lip movement mismatch detected in video.",
+    "compression": "Compression artifacts are consistent with original content.",
+    "noise_pattern": "Noise pattern analysis indicates natural camera sensor origin."
+  },
+  "footer": {
+    "description": "Advanced AI-powered content verification for the digital age.",
+    "rights": "All rights reserved."
+  }
+}
